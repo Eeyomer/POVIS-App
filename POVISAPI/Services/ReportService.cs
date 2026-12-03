@@ -379,8 +379,8 @@ namespace POVISAPI.Services
                     Section = v.OrdinanceSection != null ? v.OrdinanceSection.SectionCode : "",
                     OffenseLevel = v.OffenseLevel,
                     Status = v.Status.ToString(),
-                    Officer = v.ApprehendingOfficer ?? "",
-                    DeputationNumber = v.ApprehendingOfficerDeputationNumber ?? ""
+                    Witness = v.Witness ?? "",
+                    Remarks = v.Remarks ?? ""
                 })
                 .ToListAsync();
 

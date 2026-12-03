@@ -215,8 +215,8 @@ namespace POVISAPI.Models.DTO
         public string Section { get; set; } = string.Empty;
         public int OffenseLevel { get; set; }
         public string Status { get; set; } = string.Empty;
-        public string Officer { get; set; } = string.Empty;
-        public string DeputationNumber { get; set; } = string.Empty;
+        public string Witness { get; set; } = string.Empty;
+        public string Remarks { get; set; } = string.Empty;
     }
 
     public class ApprehensionReportDTO

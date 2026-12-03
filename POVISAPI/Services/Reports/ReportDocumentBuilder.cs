@@ -287,7 +287,7 @@ namespace POVISAPI.Services.Reports
                     Col("BARANGAY", 2.4, ColumnKind.Text), Col("PLACE", 3, ColumnKind.Text),
                     Col("ORDINANCE", 3.6, ColumnKind.Text), Col("SECTION", 1.8, ColumnKind.Text),
                     Col("OFFENSE", 1.4, ColumnKind.Center), Col("STATUS", 2, ColumnKind.Center),
-                    Col("APPREHENDING OFFICER", 3.4, ColumnKind.Text), Col("DEPUTATION NO.", 2, ColumnKind.Center)
+                    Col("WITNESS", 3.4, ColumnKind.Text), Col("REMARKS", 4, ColumnKind.Text)
                 },
                 EmptyMessage = "No apprehensions recorded for this selection."
             };
@@ -298,7 +298,7 @@ namespace POVISAPI.Services.Reports
                 table.Rows.Add(new object?[]
                 {
                     n, x.OvrNumber, x.DateOfOccurrence, x.TimeOfOccurrence?.ToString("HH:mm") ?? "", x.ViolatorName.ToUpperInvariant(),
-                    x.Barangay, x.Place, x.Ordinance, x.Section, OffenseLevels.Ordinal(x.OffenseLevel), x.Status, x.Officer.ToUpperInvariant(), x.DeputationNumber
+                    x.Barangay, x.Place, x.Ordinance, x.Section, OffenseLevels.Ordinal(x.OffenseLevel), x.Status, x.Witness.ToUpperInvariant(), x.Remarks
                 });
             }
 
